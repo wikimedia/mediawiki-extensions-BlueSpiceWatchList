@@ -1,8 +1,28 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"bs-watchlist-droplet-name": "پارھا تندیر"
+	"bs-watchlist-desc": "نگرانی لسٹ وجٹ تے ٹیگ رلیندی ہے",
+	"bs-watchlist-pref-sort-time": "ویلا",
+	"bs-watchlist-pref-sort-title": "عنوان",
+	"bs-watchlist-tag-watchlist-desc": "اوہ مضمون ݙکھیندی ہے جنہاں وچ سب توں حالیہ تبدیلیاں ہِن تے تُہاݙی نگرانی لسٹ تے ہِن۔",
+	"bs-watchlist-ve-watchlistinspector-title": "نگرانی لسٹ",
+	"bs-watchlist-tag-watchlist-attr-count-help": "نگرانی لسٹ تے اندراجاں دی ڳݨتری ݙکھائی ونڄݨی چاہیدی ہے",
+	"bs-watchlist-tag-watchlist-attr-maxtitlelength-help": "عنوان دے اکھراں دی ڳݨتری جیڑھے ݙکھائے ونڄݨے چاہیدے ہِن۔ ایہ 5 تے 500 دے وچ ڳݨتری تھی سڳدی ہے۔",
+	"bs-watchlist-tag-watchlist-attr-order-help": "لسٹ ویلے یا صفحے دے ناں نال ترتیب ݙتی ݙکھیندی ہے",
+	"bs-watchlist-ve-watchlist-attr-pagename-label": "صفحے دا ناں",
+	"bs-watchlist-ve-watchlist-attr-time-label": "ویلا",
+	"bs-watchlist-tag-watchlist-no-user": "نگرانی لسٹ ݙکھائی کائنی ونڄ سڳدی کیوں جو کُئی ورتن آلا لاگ ان کائنی",
+	"bs-watchlist-tag-watchlist-no-entries": "نگرانی لسٹ وچ ݙکھاوݨ کیتے صفحیاں تے کُئی تبدیلی کائنی",
+	"bs-watchlist-tag-watchlist-attr-pagename-help": "صفحے دا ناں مدد",
+	"bs-watchlist-tag-watchlist-attr-time-help": "ویلا مدد",
+	"bs-watchlist-droplet-name": "پارھا تندیر",
+	"bs-watchlist-droplet-description": "نگرانی لسٹ وچ شامل صفحیاں دیاں تازہ ترین تبدیلیاں",
+	"bs-watchlist-usersidebar-title": "نگرانی لسٹ",
+	"bs-watchlist-ve-watchlist-attr-number-result-label": "ݙکھائے ڳئے صفحیاں دی ڳݨتری",
+	"bs-watchlist-ve-watchlist-attr-titlelength-label": "صفحے عنواناں دی ودھ توں ودھ لمبائی",
+	"bs-watchlist-ve-watchlist-attr-sort-by-label": "ترتیب نال"
 }
