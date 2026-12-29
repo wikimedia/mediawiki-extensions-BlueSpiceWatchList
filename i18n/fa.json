@@ -5,7 +5,8 @@
 			"Dalba",
 			"Huji",
 			"Jeeputer",
-			"Mohammad ebz"
+			"Mohammad ebz",
+			"LProfo"
 		]
 	},
 	"bs-watchlist-pref-sort-time": "زمان",
@@ -17,5 +18,6 @@
 	"bs-watchlist-ve-watchlist-attr-pagename-label": "نام صفحه",
 	"bs-watchlist-ve-watchlist-attr-time-label": "زمان",
 	"bs-watchlist-tag-watchlist-attr-pagename-help": "راهنمای نام صفحه",
-	"bs-watchlist-tag-watchlist-attr-time-help": "راهنمای زمان"
+	"bs-watchlist-tag-watchlist-attr-time-help": "راهنمای زمان",
+	"bs-watchlist-ve-watchlist-attr-titlelength-label": "بیشینهٔ طول عنوان صفحه‌ها"
 }
